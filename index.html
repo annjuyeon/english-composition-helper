@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Study Helper - Daily Korean to English Practice</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <i class="fas fa-language"></i>
+                English Study Helper
+                <i class="fas fa-graduation-cap"></i>
+            </h1>
+            <p class="subtitle">한국어 문장을 영어로 번역해보세요</p>
+        </header>
+
+        <main class="main-content">
+            <div class="sentence-card">
+                <div class="sentence-content">
+                    <h3 class="language-label">한국어 문장:</h3>
+                    <p id="korean-sentence" class="sentence-text korean-text">
+                        로딩 중...
+                    </p>
+                    <p id="sentence-author" class="sentence-author"></p>
+                </div>
+                
+                <div class="composition-section">
+                    <h3 class="language-label">영어로 번역해보세요:</h3>
+                    <textarea 
+                        id="english-composition" 
+                        class="composition-input" 
+                        placeholder="여기에 영어로 번역해보세요..."
+                        rows="4"
+                    ></textarea>
+                    
+                    <div class="composition-actions">
+                        <button id="check-btn" class="btn btn-primary">
+                            <i class="fas fa-check"></i>
+                            확인하기
+                        </button>
+                        <button id="show-answer-btn" class="btn btn-secondary">
+                            <i class="fas fa-eye"></i>
+                            정답 보기
+                        </button>
+                        <button id="clear-btn" class="btn btn-outline">
+                            <i class="fas fa-eraser"></i>
+                            지우기
+                        </button>
+                    </div>
+                </div>
+
+                <div id="result-section" class="result-section" style="display: none;">
+                    <div id="feedback" class="feedback"></div>
+                    <div id="correct-answer" class="correct-answer" style="display: none;">
+                        <h4>정답:</h4>
+                        <p id="english-answer"></p>
+                    </div>
+                </div>
+                
+                <div class="card-actions">
+                    <button id="new-sentence-btn" class="btn btn-primary">
+                        <i class="fas fa-sync-alt"></i>
+                        새로운 문장
+                    </button>
+                    <button id="share-btn" class="btn btn-secondary">
+                        <i class="fas fa-share"></i>
+                        공유하기
+                    </button>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-card">
+                    <h3><i class="fas fa-calendar-alt"></i> 오늘 날짜</h3>
+                    <p id="current-date"></p>
+                </div>
+                <div class="info-card">
+                    <h3><i class="fas fa-clock"></i> 다음 업데이트</h3>
+                    <p id="next-update"></p>
+                </div>
+                <div class="info-card">
+                    <h3><i class="fas fa-chart-line"></i> 학습 통계</h3>
+                    <p id="study-stats">오늘: 0문장 학습</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 English Study Helper. 영어 학습을 위한 도구입니다. <i class="fas fa-heart"></i></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
